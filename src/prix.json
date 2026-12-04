@@ -7,31 +7,31 @@
     "elecPeriode": "2026-S1"
   },
   "SE": {
-    "essence": 1.36,
-    "diesel": 1.81,
+    "essence": 1.32,
+    "diesel": 1.78,
     "elec": 0.306,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "FR": {
-    "essence": 2,
-    "diesel": 2.1,
+    "essence": 1.96,
+    "diesel": 2.02,
     "elec": 0.249,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "ES": {
-    "essence": 1.56,
-    "diesel": 1.79,
+    "essence": 1.5,
+    "diesel": 1.73,
     "elec": 0.251,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "BE": {
-    "essence": 1.72,
-    "diesel": 2.21,
+    "essence": 1.68,
+    "diesel": 2.15,
     "elec": 0.358,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "UK": {
@@ -42,24 +42,24 @@
     "elecPeriode": null
   },
   "EU": {
-    "essence": 1.78,
-    "diesel": 2,
+    "essence": 1.75,
+    "diesel": 1.95,
     "elec": 0.283,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "IT": {
-    "essence": 1.94,
-    "diesel": 2.2,
+    "essence": 1.93,
+    "diesel": 2.19,
     "elec": 0.314,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "DE": {
-    "essence": 1.96,
-    "diesel": 2.13,
+    "essence": 1.93,
+    "diesel": 2.11,
     "elec": 0.362,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "US": {
@@ -84,10 +84,10 @@
     "elecPeriode": null
   },
   "PL": {
-    "essence": 1.31,
-    "diesel": 1.63,
+    "essence": 1.28,
+    "diesel": 1.57,
     "elec": 0.3,
-    "carbDate": "2026-11-23",
+    "carbDate": "2026-11-30",
     "elecPeriode": "2026-S1"
   },
   "IN": {
